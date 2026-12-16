@@ -1,86 +1,42 @@
 
-<h1 align="center">Hey 👋, I'm Ronak Thakur</h1>
+# Ronak Thakur
 
-<h3 align="center">
-  Computer Science Student | Aspiring AI Security Engineer
-</h3>
+### B.Tech Computer Science Student | Aspiring AI Security Engineer
 
-<p align="center">
-  Passionate about programming, problem solving,
-  cybersecurity and emerging technologies.
-</p>
+Computer Science student at Jaypee Institute of Information Technology (JIIT), Noida, interested in software development, cybersecurity, and AI security.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ronak-thakur-b043a6219/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Ronakthakur22">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+## About Me
 
----
+- Currently pursuing B.Tech in Computer Science.
+- Solved **100+ problems on LeetCode**.
+- Interested in Data Structures, Algorithms, and problem-solving.
+- Building practical projects to strengthen my development skills.
+- Exploring AI Security and Cybersecurity.
 
-## 👨‍💻 About Me
+## Technical Skills
 
-- 🎓 BTech Computer Science student at JIIT Noida.
-- 💻 Interested in software development and problem solving.
-- 🔐 Aspiring AI Security Engineer.
-- 🌱 Continuously learning and improving my technical skills.
-- 🚀 Enjoy building practical projects and exploring new technologies.
+**Languages:** C, C++, Python, JavaScript
 
-## 🛠️ Tech Stack
+**Web Technologies:** HTML, CSS
 
-**Languages**
-- C
-- C++
-- Python
-- JavaScript
+**Core Concepts:** Data Structures and Algorithms, OOP, DBMS, STL
 
-**Web Development**
-- HTML
-- CSS
+## Projects
 
-**Computer Science**
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- DBMS
-- STL
+- **Smart Banking System** – C++-based banking application.
+- **Hostel Management System (HostelHub)** – Web-based hostel management platform.
+- **AI-Powered Network Intrusion Detection System** – In progress.
 
-**Areas of Interest**
-- Artificial Intelligence
-- Cybersecurity
-- AI Security
+## Problem Solving
 
-## 🚀 My Projects
+**100+ LeetCode Problems Solved**
 
-### 1. Smart Banking System
-Banking application developed using C++ with a web-based frontend.
+[View My LeetCode Profile](https://leetcode.com/u/RONAKTHAKUR_22/)
 
-Tech: C++, HTML, CSS, JavaScript
+## Connect With Me
 
-[View Repository](https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM)
+- [LinkedIn](https://www.linkedin.com/in/ronak-thakur-b043a6219/)
+- [GitHub](https://github.com/Ronakthakur22)
+- [LeetCode](https://leetcode.com/u/RONAKTHAKUR_22/)
 
-### 2. Hostel Management System – HostelHub
-Web-based hostel management application with student and admin functionality.
-
-Tech: HTML, CSS, JavaScript
-
-[View Repository](https://github.com/Ronakthakur22/HOSTEL-MANAGEMENT-SYSTEM)
-
-### 3. AI-Powered Network Intrusion Detection System
-An ongoing project focused on machine learning and network intrusion detection.
-
-Tech: Python, Machine Learning, Cybersecurity
-
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/ronak-thakur-b043a6219/
-- GitHub: https://github.com/Ronakthakur22
-
----
-
-<p align="center">
-  <i>Learning, Building and Growing Every Day 🚀</i>
-</p>
 
