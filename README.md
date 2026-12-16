@@ -1,80 +1,133 @@
 
 <h1 align="center">Hi, I'm Ronak Thakur</h1>
 
-<h3 align="center">B.Tech CSE Student | Aspiring AI Security Engineer</h3>
+<h3 align="center">B.Tech Computer Science Student | Aspiring AI Security Engineer</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-100%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Security-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Student-JIIT%20Noida-purple?style=for-the-badge" />
+  <a href="https://leetcode.com/u/RONAKTHAKUR_22/">
+    <img src="https://img.shields.io/badge/LeetCode-100%2B%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 100+ Solved" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20Security-blue?style=for-the-badge" alt="AI Security" />
+  <img src="https://img.shields.io/badge/College-JIIT%20Noida-purple?style=for-the-badge" alt="JIIT Noida" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science** at **JIIT Noida**.
+- 🎓 Pursuing **B.Tech in Computer Science** at **Jaypee Institute of Information Technology (JIIT), Noida**.
 - 💡 Interested in **Artificial Intelligence, Cybersecurity, and Software Development**.
 - 🧠 Solved **100+ problems on LeetCode**.
-- 💻 Building projects to strengthen my development skills.
+- 💻 Building practical projects to strengthen my technical skills.
 - 🎯 Working towards becoming an **AI Security Engineer**.
 
-## 🛠️ Technical Skills
+---
 
-**Programming Languages**
+## 🛠️ Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" />
-</p>
-
-**Web Technologies**
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <a href="https://en.cppreference.com/w/c" target="_blank">
+    <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" />
+  </a>
+  <a href="https://isocpp.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=cpp" height="55" alt="C++" />
+  </a>
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://skillicons.dev/icons?i=js" height="55" alt="JavaScript" />
+  </a>
 </p>
 
-**Core Concepts**
+### Web Technologies
 
-`Data Structures & Algorithms` `OOP` `DBMS` `STL`
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+    <img src="https://skillicons.dev/icons?i=html" height="55" alt="HTML5" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+    <img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS3" />
+  </a>
+</p>
+
+### Core Concepts
+
+<p>
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-6A5ACD?style=flat-square" />
+  <img src="https://img.shields.io/badge/DBMS-008080?style=flat-square" />
+  <img src="https://img.shields.io/badge/STL-239120?style=flat-square" />
+</p>
+
+---
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| [Smart Banking System](https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM) | C++-based banking application |
-| [Hostel Management System](https://github.com/Ronakthakur22/HOSTEL-MANAGEMENT-SYSTEM) | Web-based hostel management platform |
-| AI-Powered Network Intrusion Detection System | Currently in development |
+### 1. Smart Banking System
 
-## 🧠 LeetCode
+A C++-based banking application featuring account management and practical banking operations.
+
+**Technologies:** C++, HTML, CSS, JavaScript
+
+[View Repository](https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM)
+
+### 2. Hostel Management System – HostelHub
+
+A web-based hostel management platform with student and admin dashboards.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[View Repository](https://github.com/Ronakthakur22/HOSTEL-MANAGEMENT-SYSTEM)
+
+### 3. AI-Powered Network Intrusion Detection System
+
+Currently in development.
+
+**Focus:** Artificial Intelligence, Cybersecurity, Network Intrusion Detection
+
+---
+
+## 🧠 Problem Solving
 
 <p align="center">
   <a href="https://leetcode.com/u/RONAKTHAKUR_22/">
-    <img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems%20Solved-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="100+ LeetCode Problems Solved" />
   </a>
 </p>
 
 <p align="center">
-  <b>Consistently improving problem-solving and algorithmic thinking.</b>
+  Practising Data Structures, Algorithms, and logical problem-solving.
 </p>
 
-## 🌐 Connect With Me
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/ronak-thakur-b043a6219/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Ronakthakur22">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
   <a href="https://leetcode.com/u/RONAKTHAKUR_22/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+    <b>Visit My LeetCode Profile →</b>
   </a>
 </p>
 
 ---
 
+## 🌐 Connect With Me
+
 <p align="center">
-  <b>Learning • Building • Improving</b>
+  <a href="https://www.linkedin.com/in/ronak-thakur-b043a6219/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Ronakthakur22" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://leetcode.com/u/RONAKTHAKUR_22/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
 </p>
+
+---
+
+<h3 align="center">Learning | Building | Improving</h3>
+<h4 align="center">Always curious. Always improving.</h4>
+
 
 
