@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Ronak Thakur</h1>
 
 <h3 align="center">B.Tech Computer Science Student | Aspiring AI Security Engineer</h3>
@@ -51,6 +50,12 @@
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
     <img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS3" />
   </a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=fastapi" height="55" alt="FastAPI" />
+  </a>
+  <a href="https://www.sqlite.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=sqlite" height="55" alt="SQLite" />
+  </a>
 </p>
 
 ### Core Concepts
@@ -60,6 +65,7 @@
   <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-6A5ACD?style=flat-square" />
   <img src="https://img.shields.io/badge/DBMS-008080?style=flat-square" />
   <img src="https://img.shields.io/badge/STL-239120?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20Security-4B0082?style=flat-square" />
 </p>
 
 ---
@@ -76,9 +82,9 @@ A C++-based banking application featuring account management and practical banki
 
 ### 2. Hostel Management System – HostelHub
 
-A web-based hostel management platform with student and admin dashboards.
+A web-based hostel management platform with student and admin dashboards, upgraded with FastAPI, layered AI security, and normalized DBMS fundamentals.
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** Python, FastAPI, SQLite, SQLAlchemy, Jinja2, HTML, CSS, JavaScript, Pytest
 
 [View Repository](https://github.com/Ronakthakur22/HOSTEL-MANAGEMENT-SYSTEM)
 
@@ -128,6 +134,5 @@ Currently in development.
 
 <h3 align="center">Learning | Building | Improving</h3>
 <h4 align="center">Always curious. Always improving.</h4>
-
 
 
