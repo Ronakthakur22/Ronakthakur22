@@ -90,18 +90,9 @@ A web-based hostel management platform with student and admin dashboards, upgrad
 
 ### 3. AI-Powered Network Intrusion Detection System (AI-NIDS)
 
-A network intrusion detection project that combines a **C++ packet-analysis engine** with a **Python machine-learning pipeline** to identify suspicious network activity. It supports live packet capture and PCAP/PCAPNG replay, signature-based detection, behaviour-based detection (including port scans and SYN floods), and ML-based flow analysis.
+A C++ and Python-based system that detects suspicious network activity using signature rules, behaviour analysis, and machine learning.
 
-**Key Features:**
-- Packet parsing, flow tracking, and 22 network-flow features.
-- Signature and behaviour-based threat detection.
-- Random Forest and Isolation Forest models.
-- SQLite storage, terminal dashboard, local web dashboard, and CSV/JSON reports.
-- Automated tests and documented architecture.
-
-**Technologies:** C++17, Python, libpcap/Npcap, scikit-learn, SQLite, HTML, CSS, JavaScript
-
-**Testing note:** The project has been tested with simulated traffic and Linux loopback capture. The out-of-the-box ML models use simulated training data; real-world detection performance is not guaranteed. Windows live capture and several other environments remain unverified.
+**Technologies:** C++17, Python, scikit-learn, SQLite
 
 [View Repository](https://github.com/Ronakthakur22/AI-Powered-Network-Intrusion-Detection-System)
 
