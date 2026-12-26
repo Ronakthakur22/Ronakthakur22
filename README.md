@@ -27,45 +27,38 @@
 ### Programming Languages
 
 <p>
-  <a href="https://en.cppreference.com/w/c" target="_blank">
-    <img src="https://skillicons.dev/icons?i=c" height="55" alt="C" />
-  </a>
-  <a href="https://isocpp.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=cpp" height="55" alt="C++" />
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python" height="55" alt="Python" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://skillicons.dev/icons?i=js" height="55" alt="JavaScript" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" height="55" alt="C, C++, Python, JavaScript" />
 </p>
 
-### Web Technologies
+### Web Development
 
 <p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" height="55" alt="HTML5" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS3" />
-  </a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=fastapi" height="55" alt="FastAPI" />
-  </a>
-  <a href="https://www.sqlite.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=sqlite" height="55" alt="SQLite" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=html,css,fastapi" height="55" alt="HTML, CSS, FastAPI" />
+  <img src="https://img.shields.io/badge/Jinja2-Template%20Engine-B41717?style=flat-square" alt="Jinja2" />
+</p>
+
+### Databases & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github" height="55" alt="SQLite, Git, GitHub" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=flat-square" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=flat-square" alt="Pytest" />
+</p>
+
+### AI & Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
 ### Core Concepts
 
 <p>
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00599C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-6A5ACD?style=flat-square" />
-  <img src="https://img.shields.io/badge/DBMS-008080?style=flat-square" />
-  <img src="https://img.shields.io/badge/STL-239120?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%20Security-4B0082?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00599C?style=flat-square" alt="Data Structures and Algorithms" />
+  <img src="https://img.shields.io/badge/Object%20Oriented%20Programming-6A5ACD?style=flat-square" alt="Object Oriented Programming" />
+  <img src="https://img.shields.io/badge/Linked%20Lists-239120?style=flat-square" alt="Linked Lists" />
+  <img src="https://img.shields.io/badge/STL-239120?style=flat-square" alt="STL" />
+  <img src="https://img.shields.io/badge/DBMS-008080?style=flat-square" alt="DBMS" />
 </p>
 
 ---
