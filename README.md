@@ -24,6 +24,10 @@
 
 ## 🛠️ Tech Stack
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=C+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;HTML+%7C+CSS+%7C+FastAPI;SQLite+%7C+Git+%7C+GitHub;Scikit-learn+%7C+AI%2FML" alt="Animated Tech Stack Banner" />
+</p>
+
 ### Programming Languages
 
 <p>
