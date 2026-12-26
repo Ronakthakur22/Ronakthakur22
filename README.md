@@ -26,41 +26,41 @@
 
 ### Programming Languages
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="55" height="55" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript" />
+  <a href="https://en.cppreference.com/w/c/language" title="C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="55" height="55" alt="C" /></a>
+  <a href="https://en.cppreference.com/w/cpp" title="C++"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++" /></a>
+  <a href="https://www.python.org/" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript" /></a>
 </p>
 
 ### Web Development
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="55" height="55" alt="FastAPI" />
-  <img src="https://cdn.simpleicons.org/jinja/B41717" width="55" height="55" alt="Jinja2" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3" /></a>
+  <a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="55" height="55" alt="FastAPI" /></a>
+  <a href="https://jinja.palletsprojects.com/" title="Jinja2"><img src="https://cdn.simpleicons.org/jinja/B41717" width="55" height="55" alt="Jinja2" /></a>
 </p>
 
 ### Databases & Tools
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="55" height="55" alt="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="55" height="55" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55" height="55" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="55" height="55" alt="SQLAlchemy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="55" height="55" alt="Pytest" />
+  <a href="https://www.sqlite.org/" title="SQLite"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="55" height="55" alt="SQLite" /></a>
+  <a href="https://git-scm.com/" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="55" height="55" alt="Git" /></a>
+  <a href="https://github.com/" title="GitHub"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55" height="55" alt="GitHub" /></a>
+  <a href="https://www.sqlalchemy.org/" title="SQLAlchemy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="55" height="55" alt="SQLAlchemy" /></a>
+  <a href="https://docs.pytest.org/" title="Pytest"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="55" height="55" alt="Pytest" /></a>
 </p>
 
 ### AI & Machine Learning
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="55" height="55" alt="Scikit-learn" />
+  <a href="https://scikit-learn.org/" title="Scikit-learn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="55" height="55" alt="Scikit-learn" /></a>
 </p>
 
 ### Core Concepts
 <p>
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="DSA" />
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-6A5ACD?style=for-the-badge" alt="OOP" />
-  <img src="https://img.shields.io/badge/Linked%20Lists-239120?style=for-the-badge" alt="Linked Lists" />
-  <img src="https://img.shields.io/badge/STL-C%2B%2B%20Standard%20Library-239120?style=for-the-badge&logo=cplusplus&logoColor=white" alt="STL" />
-  <img src="https://img.shields.io/badge/DBMS-Database%20Management-008080?style=for-the-badge&logo=databricks&logoColor=white" alt="DBMS" />
+  <a href="https://www.geeksforgeeks.org/data-structures/" title="Data Structures and Algorithms"><img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="DSA" /></a>
+  <a href="https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/" title="Object-Oriented Programming"><img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-6A5ACD?style=for-the-badge" alt="OOP" /></a>
+  <a href="https://www.geeksforgeeks.org/data-structures/linked-list/" title="Linked Lists"><img src="https://img.shields.io/badge/Linked%20Lists-239120?style=for-the-badge" alt="Linked Lists" /></a>
+  <a href="https://en.cppreference.com/w/cpp/standard_library" title="C++ Standard Template Library"><img src="https://img.shields.io/badge/STL-C%2B%2B%20Standard%20Library-239120?style=for-the-badge&logo=cplusplus&logoColor=white" alt="STL" /></a>
+  <a href="https://www.geeksforgeeks.org/dbms/" title="Database Management Systems"><img src="https://img.shields.io/badge/DBMS-Database%20Management-008080?style=for-the-badge&logo=databricks&logoColor=white" alt="DBMS" /></a>
 </p>
 
 ---
