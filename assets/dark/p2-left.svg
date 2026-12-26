@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 738 66" width="738" height="66" role="img" aria-label="HostelHub AI Secure">
+  <rect width="738" height="66" fill="#0d1117"/>
+  <line x1="0.5" y1="0" x2="0.5" y2="66" stroke="#30363d"/>
+  <rect x="27" y="0" width="711" height="66" fill="#161b22"/>
+  <line x1="27" y1="0" x2="27" y2="66" stroke="#30363d"/>
+  <line x1="194" y1="0" x2="194" y2="66" stroke="#30363d"/>
+  <line x1="548" y1="0" x2="548" y2="66" stroke="#30363d"/>
+  <line x1="27" y1="65.5" x2="738" y2="65.5" stroke="#30363d"/>
+  <text x="39" y="37" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.6" font-weight="600">HostelHub AI Secure</text>
+  <text x="206" y="29" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.8">Hostel management platform with student/admin</text>
+  <text x="206" y="46" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.8">portals, normalized DBMS &amp; AI security guardrails</text>
+  <text x="560" y="29" fill="#8d96a0" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2">FastAPI · SQLAlchemy</text>
+  <text x="560" y="46" fill="#8d96a0" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.2">SQLite · Jinja2</text>
+</svg>

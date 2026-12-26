@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252" width="900" height="252" role="img" aria-label="About Me and Tech Stack">
+  <rect width="900" height="252" fill="#0d1117"/><line x1="0.5" y1="0" x2="0.5" y2="252" stroke="#30363d"/><line x1="899.5" y1="0" x2="899.5" y2="252" stroke="#30363d"/>
+  <line x1="27" y1="14" x2="873" y2="14" stroke="#30363d"/>
+  <text x="27" y="52" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600">About Me</text>
+  <line x1="27" y1="64" x2="873" y2="64" stroke="#30363d"/>
+  <text x="27" y="92" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.2">I am pursuing a <tspan font-weight="700">BTech in Computer Science Engineering</tspan> at <tspan font-weight="700">Jaypee Institute of Information Technology (JIIT), Noida</tspan></text>
+  <text x="27" y="113" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.2">(2025–2029 batch), based in Faridabad, India. I focus on software development fundamentals—C++, C, Python,</text>
+  <text x="27" y="134" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.2">DSA, and OOP—and build practical systems in network security, full-stack web apps, and AI security.</text>
+  <text x="27" y="156" fill="#8d96a0" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.2">Working toward becoming an <tspan fill="#e6edf3" font-weight="600">AI Security Engineer</tspan> · Open to software engineering and cybersecurity internships.</text>
+  <line x1="27" y1="178" x2="873" y2="178" stroke="#30363d"/>
+  <text x="27" y="210" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="21" font-weight="600">Tech Stack</text>
+  <line x1="27" y1="220" x2="873" y2="220" stroke="#30363d"/>
+  <text x="27" y="244" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Programming Languages</text>
+</svg>

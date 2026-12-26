@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 62" width="900" height="62" role="img" aria-label="Footer">
+  <rect width="900" height="62" fill="#0d1117"/>
+  <path d="M0.5 0 V50 Q0.5 61.5 12 61.5 H888 Q899.5 61.5 899.5 50 V0" fill="none" stroke="#30363d"/>
+  <text x="27" y="37" fill="#8d96a0" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11">JIIT Noida · Faridabad, India</text>
+  <text x="873" y="37" text-anchor="end" fill="#34d399" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="600">Open to Internship Opportunities</text>
+</svg>
