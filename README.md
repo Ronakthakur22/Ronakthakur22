@@ -3,119 +3,91 @@
 </p>
 
 <p align="center">
-  <a href="https://ronakthakur22.github.io/ronak-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <strong>Ronak Thakur</strong> · BTech CSE (2025–2029) at JIIT Noida · Aspiring AI Security Engineer
+</p>
+
+<p align="center">
+  <a href="https://ronakthakur22.github.io/ronak-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/ronak-thakur-b043a6219/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/RONAKTHAKUR_22/"><img src="https://img.shields.io/badge/LeetCode-102_Solved-ca8a04?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="mailto:ronakthakur2245@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-db2777?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<br />
+---
 
-<p align="center">
-  <img alt="About Me" src="./assets/headers/about.svg" width="100%" />
-</p>
-<p align="center">
-  <img alt="Pursuing BTech in Computer Science Engineering at JIIT Noida (2025–2029 batch), based in Faridabad, India. Focused on C++, C, Python, DSA, OOP, network security, full-stack web apps, and AI security." src="./assets/about-dark.svg" width="100%" />
-</p>
+## About Me
 
-<br />
+I am pursuing a **BTech in Computer Science Engineering** at **Jaypee Institute of Information Technology (JIIT), Noida** (2025–2029 batch), based in Faridabad, India. I focus on software development fundamentals—C++, C, Python, DSA, and OOP—and build practical systems in network security, full-stack web apps, and AI security.
 
-<p align="center">
-  <img alt="Tech Stack" src="./assets/headers/tech.svg" width="100%" />
-</p>
+Working toward becoming an **AI Security Engineer** · Currently open to software engineering and cybersecurity internship opportunities.
 
-<p align="center">
-  <img alt="Programming Languages" src="./assets/headers/cat-lang.svg" width="100%" />
-</p>
-<p align="center">
-  <a href="./TECH_STACK.md#c" title="C — Low-level systems & CS fundamentals"><img src="./assets/icons/c.svg" width="84" height="84" alt="C" /></a>
-  <a href="./TECH_STACK.md#cpp" title="C++ (C++17 & STL) — AI-NIDS engine, Smart Banking, LeetCode"><img src="./assets/icons/cpp.svg" width="84" height="84" alt="C++17" /></a>
-  <a href="./TECH_STACK.md#python" title="Python — AI-NIDS ML & HostelHub FastAPI"><img src="./assets/icons/python.svg" width="84" height="84" alt="Python" /></a>
-  <a href="./TECH_STACK.md#javascript" title="JavaScript — Interactive web UIs & dashboards"><img src="./assets/icons/javascript.svg" width="84" height="84" alt="JavaScript" /></a>
-  <a href="./TECH_STACK.md#typescript" title="TypeScript — Developer Portfolio"><img src="./assets/icons/typescript.svg" width="84" height="84" alt="TypeScript" /></a>
+---
+
+## Tech Stack
+
+### Programming Languages
+<p align="left">
+  <a href="./TECH_STACK.md#c" title="C — Low-level systems & CS fundamentals"><img src="./assets/icons/c.svg" width="68" height="68" alt="C" /></a>
+  <a href="./TECH_STACK.md#cpp" title="C++ (C++17 & STL) — AI-NIDS engine, Smart Banking, LeetCode"><img src="./assets/icons/cpp.svg" width="68" height="68" alt="C++17" /></a>
+  <a href="./TECH_STACK.md#python" title="Python — AI-NIDS ML & HostelHub FastAPI"><img src="./assets/icons/python.svg" width="68" height="68" alt="Python" /></a>
+  <a href="./TECH_STACK.md#javascript" title="JavaScript — Interactive web UIs & dashboards"><img src="./assets/icons/javascript.svg" width="68" height="68" alt="JavaScript" /></a>
+  <a href="./TECH_STACK.md#typescript" title="TypeScript — Developer Portfolio"><img src="./assets/icons/typescript.svg" width="68" height="68" alt="TypeScript" /></a>
 </p>
 
-<p align="center">
-  <img alt="Web Development" src="./assets/headers/cat-web.svg" width="100%" />
-</p>
-<p align="center">
-  <a href="./TECH_STACK.md#html5" title="HTML5 — Semantic markup & page structure"><img src="./assets/icons/html5.svg" width="84" height="84" alt="HTML5" /></a>
-  <a href="./TECH_STACK.md#css3" title="CSS3 — Responsive layouts & dark/light themes"><img src="./assets/icons/css3.svg" width="84" height="84" alt="CSS3" /></a>
-  <a href="./TECH_STACK.md#fastapi" title="FastAPI — HostelHub AI Secure backend"><img src="./assets/icons/fastapi.svg" width="84" height="84" alt="FastAPI" /></a>
-  <a href="./TECH_STACK.md#jinja2" title="Jinja2 — HostelHub student & admin portals"><img src="./assets/icons/jinja2.svg" width="84" height="84" alt="Jinja2" /></a>
-  <a href="./TECH_STACK.md#react" title="React — Developer Portfolio UI"><img src="./assets/icons/react.svg" width="84" height="84" alt="React" /></a>
+### Web Development
+<p align="left">
+  <a href="./TECH_STACK.md#html5" title="HTML5 — Semantic markup & page structure"><img src="./assets/icons/html5.svg" width="68" height="68" alt="HTML5" /></a>
+  <a href="./TECH_STACK.md#css3" title="CSS3 — Responsive layouts & dark/light themes"><img src="./assets/icons/css3.svg" width="68" height="68" alt="CSS3" /></a>
+  <a href="./TECH_STACK.md#fastapi" title="FastAPI — HostelHub AI Secure backend"><img src="./assets/icons/fastapi.svg" width="68" height="68" alt="FastAPI" /></a>
+  <a href="./TECH_STACK.md#jinja2" title="Jinja2 — HostelHub student & admin portals"><img src="./assets/icons/jinja2.svg" width="68" height="68" alt="Jinja2" /></a>
+  <a href="./TECH_STACK.md#react" title="React — Developer Portfolio UI"><img src="./assets/icons/react.svg" width="68" height="68" alt="React" /></a>
 </p>
 
-<p align="center">
-  <img alt="Databases & Tools" src="./assets/headers/cat-db.svg" width="100%" />
-</p>
-<p align="center">
-  <a href="./TECH_STACK.md#sqlite" title="SQLite — AI-NIDS & HostelHub DBMS"><img src="./assets/icons/sqlite.svg" width="84" height="84" alt="SQLite" /></a>
-  <a href="./TECH_STACK.md#git" title="Git — Version control"><img src="./assets/icons/git.svg" width="84" height="84" alt="Git" /></a>
-  <a href="./TECH_STACK.md#github" title="GitHub — Repos & Pages hosting"><img src="./assets/icons/github.svg" width="84" height="84" alt="GitHub" /></a>
-  <a href="./TECH_STACK.md#sqlalchemy" title="SQLAlchemy — HostelHub ORM"><img src="./assets/icons/sqlalchemy.svg" width="84" height="84" alt="SQLAlchemy" /></a>
-  <a href="./TECH_STACK.md#pytest" title="Pytest — Automated security & DBMS tests"><img src="./assets/icons/pytest.svg" width="84" height="84" alt="Pytest" /></a>
+### Databases & Tools
+<p align="left">
+  <a href="./TECH_STACK.md#sqlite" title="SQLite — AI-NIDS & HostelHub DBMS"><img src="./assets/icons/sqlite.svg" width="68" height="68" alt="SQLite" /></a>
+  <a href="./TECH_STACK.md#git" title="Git — Version control"><img src="./assets/icons/git.svg" width="68" height="68" alt="Git" /></a>
+  <a href="./TECH_STACK.md#github" title="GitHub — Repos & Pages hosting"><img src="./assets/icons/github.svg" width="68" height="68" alt="GitHub" /></a>
+  <a href="./TECH_STACK.md#sqlalchemy" title="SQLAlchemy — HostelHub ORM"><img src="./assets/icons/sqlalchemy.svg" width="68" height="68" alt="SQLAlchemy" /></a>
+  <a href="./TECH_STACK.md#pytest" title="Pytest — Automated security & DBMS tests"><img src="./assets/icons/pytest.svg" width="68" height="68" alt="Pytest" /></a>
 </p>
 
-<p align="center">
-  <img alt="AI & Machine Learning" src="./assets/headers/cat-ai.svg" width="100%" />
-</p>
-<p align="center">
-  <a href="./TECH_STACK.md#scikit-learn" title="scikit-learn — Random Forest & Isolation Forest in AI-NIDS"><img src="./assets/icons/scikit-learn.svg" width="84" height="84" alt="scikit-learn" /></a>
+### AI & Machine Learning
+<p align="left">
+  <a href="./TECH_STACK.md#scikit-learn" title="scikit-learn — Random Forest & Isolation Forest in AI-NIDS"><img src="./assets/icons/scikit-learn.svg" width="68" height="68" alt="scikit-learn" /></a>
 </p>
 
-<p align="center">
-  <img alt="Core CS Concepts: DSA, OOP, C++ STL, Linked Lists, DBMS & SQL, Network Security, AI Security, REST APIs (FastAPI), Automated Testing (pytest), ML Random & Isolation Forest" src="./assets/concepts-dark.svg" width="100%" />
+### Core Concepts
+<p align="left">
+  <img src="https://img.shields.io/badge/DSA-Data_Structures_%26_Algorithms-0b132b?style=flat-square&labelColor=0284c7" alt="DSA · Data Structures & Algorithms" />
+  <img src="https://img.shields.io/badge/OOP-Object--Oriented_Programming-0b132b?style=flat-square&labelColor=7c3aed" alt="OOP · Object-Oriented Programming" />
+  <img src="https://img.shields.io/badge/C%2B%2B-STL-0b132b?style=flat-square&labelColor=0891b2" alt="C++ STL" />
+  <img src="https://img.shields.io/badge/DS-Linked_Lists-0b132b?style=flat-square&labelColor=059669" alt="Linked Lists" />
+  <img src="https://img.shields.io/badge/DB-DBMS_%26_SQL-0b132b?style=flat-square&labelColor=d97706" alt="DBMS & SQL" />
+  <img src="https://img.shields.io/badge/SEC-Network_%26_AI_Security-0b132b?style=flat-square&labelColor=e11d48" alt="Network & AI Security" />
 </p>
 
-<br />
+---
 
-<p align="center">
-  <img alt="Problem Solving & Codebase Snapshot" src="./assets/headers/snapshot.svg" width="100%" />
-</p>
-<p align="center">
-  <img alt="LeetCode 102 solved breakdown and GitHub repository language composition (68 contributions, 62 commits, 882 KB source)" src="./assets/stats-dark.svg" width="100%" />
-</p>
-
-<br />
-
-<p align="center">
-  <img alt="Selected Projects" src="./assets/headers/projects.svg" width="100%" />
-</p>
+## Problem Solving & Codebase Snapshot
 
 <p align="center">
-  <a href="https://github.com/Ronakthakur22/AI-Powered-Network-Intrusion-Detection-System"><img alt="AI-NIDS — Network Intrusion Detection System" src="./assets/projects/ai-nids.svg" width="100%" /></a>
-</p>
-<p align="right">
-  <a href="https://github.com/Ronakthakur22/AI-Powered-Network-Intrusion-Detection-System"><img src="https://img.shields.io/badge/GitHub-View_Repo-0f172a?style=flat-square&logo=github&logoColor=fb7185" alt="AI-NIDS Repo" /></a>
+  <img alt="LeetCode 102 solved breakdown and GitHub repository language composition" src="./assets/stats-dark.svg" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Ronakthakur22/HostelHub-AI-Secure"><img alt="HostelHub AI Secure" src="./assets/projects/hostelhub.svg" width="100%" /></a>
-</p>
-<p align="right">
-  <a href="https://github.com/Ronakthakur22/HostelHub-AI-Secure"><img src="https://img.shields.io/badge/GitHub-View_Repo-0f172a?style=flat-square&logo=github&logoColor=c084fc" alt="HostelHub Repo" /></a>
-  <a href="https://hostelhub-ai-secure.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-7c3aed?style=flat-square&logo=render&logoColor=white" alt="HostelHub Live Demo" /></a>
-</p>
+<sub>Verified 26 Dec 2026 from public GitHub GraphQL (4 code repos, 882 KB total source) and LeetCode (<code>RONAKTHAKUR_22</code>).</sub>
 
-<p align="center">
-  <a href="https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM"><img alt="Smart Banking System" src="./assets/projects/smart-banking.svg" width="100%" /></a>
-</p>
-<p align="right">
-  <a href="https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM"><img src="https://img.shields.io/badge/GitHub-View_Repo-0f172a?style=flat-square&logo=github&logoColor=22d3ee" alt="Smart Banking Repo" /></a>
-  <a href="https://smart-banking-system-six.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="Smart Banking Live Demo" /></a>
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/Ronakthakur22/ronak-portfolio"><img alt="Developer Portfolio Website" src="./assets/projects/portfolio.svg" width="100%" /></a>
-</p>
-<p align="right">
-  <a href="https://github.com/Ronakthakur22/ronak-portfolio"><img src="https://img.shields.io/badge/GitHub-View_Repo-0f172a?style=flat-square&logo=github&logoColor=facc15" alt="Portfolio Repo" /></a>
-  <a href="https://ronakthakur22.github.io/ronak-portfolio/"><img src="https://img.shields.io/badge/Live_Site-Visit_Portfolio-ca8a04?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio Live Site" /></a>
-</p>
+## Selected Projects
 
-<br />
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **AI-NIDS** | Hybrid network intrusion detection system with C++17 packet engine, Python ML, SQLite & web dashboard | `C++17` `Python` `scikit-learn` `SQLite` | [Repo ↗](https://github.com/Ronakthakur22/AI-Powered-Network-Intrusion-Detection-System) |
+| **HostelHub AI Secure** | Hostel management platform with student/admin portals, normalized DBMS & AI security guardrails | `FastAPI` `SQLAlchemy` `SQLite` `Jinja2` | [Repo ↗](https://github.com/Ronakthakur22/HostelHub-AI-Secure) · [Live ↗](https://hostelhub-ai-secure.onrender.com/) |
+| **Smart Banking System** | Banking application built with C++ core logic and interactive browser interface | `C++` `HTML` `CSS` `JavaScript` | [Repo ↗](https://github.com/Ronakthakur22/SMART-BANKING-SYSTEM) · [Live ↗](https://smart-banking-system-six.vercel.app/) |
+| **Developer Portfolio** | Dual-theme editorial portfolio showcasing projects, skills, resume & verified stats | `React` `TypeScript` `Tailwind` `Vite` | [Repo ↗](https://github.com/Ronakthakur22/ronak-portfolio) · [Live ↗](https://ronakthakur22.github.io/ronak-portfolio/) |
 
-<p align="center">
-  <img alt="JIIT Noida · Faridabad, India · 2025–2029 Batch · Open to Internship Opportunities" src="./assets/footer-dark.svg" width="100%" />
-</p>
+---
+
+<sub>JIIT Noida · Faridabad, India · Open to Internship Opportunities</sub>
