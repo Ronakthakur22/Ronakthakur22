@@ -25,7 +25,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=C+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;HTML+%7C+CSS+%7C+FastAPI;SQLite+%7C+Git+%7C+GitHub;Scikit-learn+%7C+AI%2FML" alt="Animated Tech Stack Banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Languages%3A+C+%7C+C%2B%2B+%7C+Python+%7C+JavaScript;Web%3A+HTML+%7C+CSS+%7C+FastAPI+%7C+Jinja2;Databases+%26+Tools%3A+SQLite+%7C+Git+%7C+GitHub+%7C+SQLAlchemy+%7C+Pytest;AI+%26+ML%3A+Scikit--learn;Core%3A+DSA+%7C+OOP+%7C+Linked+Lists+%7C+STL+%7C+DBMS" alt="Animated banner covering all technologies and core concepts" />
 </p>
 
 ### Programming Languages
