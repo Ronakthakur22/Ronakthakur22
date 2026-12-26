@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="c">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="88" height="88" role="img" aria-label="C">
   <defs>
     <linearGradient id="bg-c" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f1833" />
-      <stop offset="100%" stop-color="#080e20" />
+      <stop offset="0%" stop-color="#101a38" />
+      <stop offset="100%" stop-color="#070d20" />
+    </linearGradient>
+    <linearGradient id="bar-c" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15" />
     </linearGradient>
   </defs>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#bg-c)" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.4" />
+  <rect x="1.5" y="1.5" width="85" height="85" rx="14" fill="url(#bg-c)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4" />
+  <rect x="14" y="2" width="60" height="2" rx="1" fill="url(#bar-c)" />
   
-  <svg x="12" y="12" width="40" height="40" viewBox="0 0 128 128"><path fill="#a9bacd" d="M125 50c-4-32-24-50-62-50C29 0 3 24 3 64c0 39 24 64 64 64 32 0 55-19 58-50H87c-2 11-8 20-20 20-21 0-24-16-24-33 0-23 8-35 22-35 13 0 20 7 22 20z" /></svg>
+  <svg x="24" y="13" width="40" height="40" viewBox="0 0 128 128"><path fill="#a9bacd" d="M125 50c-4-32-24-50-62-50C29 0 3 24 3 64c0 39 24 64 64 64 32 0 55-19 58-50H87c-2 11-8 20-20 20-21 0-24-16-24-33 0-23 8-35 22-35 13 0 20 7 22 20z" /></svg>
+  <rect x="7" y="60" width="74" height="19" rx="6" fill="rgba(255,255,255,0.05)" />
+  <text x="44" y="73" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700">C</text>
 </svg>

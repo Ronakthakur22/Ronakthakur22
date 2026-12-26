@@ -1,0 +1,22 @@
+<svg viewBox="0 0 860 40" width="860" height="40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Selected Projects">
+  <defs>
+    <linearGradient id="hg-proj" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070d20" />
+      <stop offset="100%" stop-color="#0c1229" />
+    </linearGradient>
+    <linearGradient id="ha-proj" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+    <linearGradient id="hl-proj" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.7" />
+      <stop offset="60%" stop-color="#fb923c" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="39" rx="10" fill="url(#hg-proj)" stroke="#fb7185" stroke-opacity="0.28" />
+  <rect x="14" y="10" width="5" height="20" rx="2.5" fill="url(#ha-proj)" />
+  <text x="30" y="25" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="0.4">Selected Projects</text>
+  <text x="842" y="24" text-anchor="end" fill="#fb7185" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.4">REPOS &amp; LIVE DEMOS</text>
+  <rect x="14" y="38.5" width="832" height="1.5" fill="url(#hl-proj)" />
+</svg>

@@ -1,0 +1,48 @@
+<svg viewBox="0 0 860 156" width="860" height="156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Computer Science Concepts">
+  <defs>
+    <linearGradient id="co-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050918" />
+      <stop offset="100%" stop-color="#0d112b" />
+    </linearGradient>
+    <linearGradient id="co-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="33%" stop-color="#a855f7" />
+      <stop offset="66%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="858.5" height="154.5" rx="14" fill="url(#co-bg)" stroke="rgba(168,85,247,0.34)" stroke-width="1.2" />
+  <rect x="20" y="1" width="820" height="3" rx="1.5" fill="url(#co-top)" />
+  <text x="24" y="29" fill="#e2e8f0" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">CORE CS CONCEPTS &amp; SPECIALIZATIONS</text>
+  <text x="836" y="29" text-anchor="end" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="9.5" font-weight="700">C · C++17 · PYTHON · JS · TS</text>
+  <rect x="24" y="44" width="272" height="28" rx="14" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="37" cy="58" r="3" fill="#38bdf8" />
+  <text x="47" y="62" fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">DSA · Data Structures &amp; Algorithms</text>
+  <rect x="306" y="44" width="256" height="28" rx="14" fill="#a855f7" fill-opacity="0.14" stroke="#a855f7" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="319" cy="58" r="3" fill="#a855f7" />
+  <text x="329" y="62" fill="#d8b4fe" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">OOP · Object-Oriented Programming</text>
+  <rect x="572" y="44" width="108" height="28" rx="14" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="585" cy="58" r="3" fill="#22d3ee" />
+  <text x="595" y="62" fill="#67e8f9" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">C++ STL</text>
+  <rect x="690" y="44" width="132" height="28" rx="14" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="703" cy="58" r="3" fill="#34d399" />
+  <text x="713" y="62" fill="#6ee7b7" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">Linked Lists</text>
+  <rect x="24" y="80" width="128" height="28" rx="14" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="37" cy="94" r="3" fill="#f59e0b" />
+  <text x="47" y="98" fill="#fde047" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">DBMS &amp; SQL</text>
+  <rect x="162" y="80" width="162" height="28" rx="14" fill="#fb7185" fill-opacity="0.14" stroke="#fb7185" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="175" cy="94" r="3" fill="#fb7185" />
+  <text x="185" y="98" fill="#fda4af" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">Network Security</text>
+  <rect x="334" y="80" width="130" height="28" rx="14" fill="#ec4899" fill-opacity="0.14" stroke="#ec4899" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="347" cy="94" r="3" fill="#ec4899" />
+  <text x="357" y="98" fill="#f9a8d4" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">AI Security</text>
+  <rect x="474" y="80" width="174" height="28" rx="14" fill="#14b8a6" fill-opacity="0.14" stroke="#14b8a6" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="487" cy="94" r="3" fill="#14b8a6" />
+  <text x="497" y="98" fill="#5eead4" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">REST APIs (FastAPI)</text>
+  <rect x="24" y="116" width="218" height="28" rx="14" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="37" cy="130" r="3" fill="#818cf8" />
+  <text x="47" y="134" fill="#c7d2fe" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">Automated Testing (pytest)</text>
+  <rect x="252" y="116" width="260" height="28" rx="14" fill="#fb923c" fill-opacity="0.14" stroke="#fb923c" stroke-opacity="0.62" stroke-width="1.1" />
+  <circle cx="265" cy="130" r="3" fill="#fb923c" />
+  <text x="275" y="134" fill="#fdba74" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700">ML · Random &amp; Isolation Forest</text>
+</svg>

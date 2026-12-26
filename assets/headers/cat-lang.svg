@@ -1,0 +1,5 @@
+<svg viewBox="0 0 860 30" width="860" height="30" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Programming Languages">
+  <rect width="860" height="30" rx="8" fill="#080f24" stroke="#38bdf8" stroke-opacity="0.32" />
+  <circle cx="18" cy="15" r="4" fill="#38bdf8" />
+  <text x="30" y="19" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">PROGRAMMING LANGUAGES</text>
+</svg>

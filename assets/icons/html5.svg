@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="html5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="88" height="88" role="img" aria-label="HTML5">
   <defs>
     <linearGradient id="bg-html5" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f1833" />
-      <stop offset="100%" stop-color="#080e20" />
+      <stop offset="0%" stop-color="#101a38" />
+      <stop offset="100%" stop-color="#070d20" />
+    </linearGradient>
+    <linearGradient id="bar-html5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#fb923c" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0.15" />
     </linearGradient>
   </defs>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#bg-html5)" stroke="#fb923c" stroke-opacity="0.48" stroke-width="1.4" />
+  <rect x="1.5" y="1.5" width="85" height="85" rx="14" fill="url(#bg-html5)" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.4" />
+  <rect x="14" y="2" width="60" height="2" rx="1" fill="url(#bar-html5)" />
   
-  <svg x="12" y="12" width="40" height="40" viewBox="0 0 128 128"><path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/><path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/></svg>
+  <svg x="24" y="13" width="40" height="40" viewBox="0 0 128 128"><path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/><path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/></svg>
+  <rect x="7" y="60" width="74" height="19" rx="6" fill="rgba(255,255,255,0.05)" />
+  <text x="44" y="73" text-anchor="middle" fill="#fdba74" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.8" font-weight="700">HTML5</text>
 </svg>
