@@ -25,35 +25,42 @@
 ## 🛠️ Tech Stack
 
 ### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js" height="55" alt="C, C++, Python, JavaScript" />
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="55" height="55" alt="C" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="55" height="55" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript" />
 </p>
 
 ### Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,fastapi" height="55" alt="HTML, CSS, FastAPI" />
-  <img src="https://img.shields.io/badge/Jinja2-Template%20Engine-B41717?style=for-the-badge&logo=jinja&logoColor=white" height="32" alt="Jinja2" />
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="55" height="55" alt="FastAPI" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jinja/jinja-original.svg" width="55" height="55" alt="Jinja2" />
 </p>
 
 ### Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlite,git,github" height="55" alt="SQLite, Git, GitHub" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-ORM-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" height="32" alt="SQLAlchemy" />
-  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" height="32" alt="Pytest" />
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="55" height="55" alt="SQLite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="55" height="55" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="55" height="55" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="55" height="55" alt="SQLAlchemy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="55" height="55" alt="Pytest" />
 </p>
 
 ### AI & Machine Learning
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="32" alt="Scikit-learn" />
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="55" height="55" alt="Scikit-learn" />
 </p>
 
 ### Core Concepts
 <p>
-  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge" height="32" alt="Data Structures and Algorithms" />
-  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-6A5ACD?style=for-the-badge" height="32" alt="Object Oriented Programming" />
-  <img src="https://img.shields.io/badge/Linked%20Lists-239120?style=for-the-badge" height="32" alt="Linked Lists" />
-  <img src="https://img.shields.io/badge/STL-C%2B%2B%20Standard%20Library-239120?style=for-the-badge" height="32" alt="STL" />
-  <img src="https://img.shields.io/badge/DBMS-Database%20Management-008080?style=for-the-badge" height="32" alt="DBMS" />
+  <img src="https://img.shields.io/badge/DSA-Data%20Structures%20%26%20Algorithms-00599C?style=for-the-badge&logo=thealgorithms&logoColor=white" alt="DSA" />
+  <img src="https://img.shields.io/badge/OOP-Object%20Oriented%20Programming-6A5ACD?style=for-the-badge" alt="OOP" />
+  <img src="https://img.shields.io/badge/Linked%20Lists-239120?style=for-the-badge" alt="Linked Lists" />
+  <img src="https://img.shields.io/badge/STL-C%2B%2B%20Standard%20Library-239120?style=for-the-badge&logo=cplusplus&logoColor=white" alt="STL" />
+  <img src="https://img.shields.io/badge/DBMS-Database%20Management-008080?style=for-the-badge&logo=databricks&logoColor=white" alt="DBMS" />
 </p>
 
 ---
